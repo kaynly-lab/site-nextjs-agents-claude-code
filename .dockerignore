@@ -1,0 +1,9 @@
+node_modules
+.next
+.git
+.claude
+CLAUDE.md
+PREMIERS-PAS.md
+install.py
+modeles
+.sauvegarde-avant-installation-*
