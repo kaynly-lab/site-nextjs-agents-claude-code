@@ -1,0 +1,2 @@
+# Scripts exécutés sous Linux (serveur, CI) : fins de ligne LF partout, même sous Windows
+* text=auto eol=lf
